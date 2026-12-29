@@ -1,5 +1,13 @@
 # House & Hammer
 
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/TingyuZhou-studio/house-and-hammer-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/TingyuZhou-studio/house-and-hammer-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
+Entered in [Make the best curling game](https://make.fun/bounty/best-curling-game-20261228-2125) on make.fun.
+Run it locally by opening `game/index.html` in a desktop browser, or build the dossier with
+`mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`.
+
 A curling duel in the browser: you (red) against The Skip (gold), four ends,
 six stones each per end, played from above on a pebble-ice sheet with the
 house, guards, take-outs, freezes, sweeping and the hammer.

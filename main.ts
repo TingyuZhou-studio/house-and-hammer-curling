@@ -17,6 +17,12 @@ import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
+
+// House & Hammer, this entry's own identity: a four-end curling duel, six stones a side,
+// where the hammer passes to the team that did not score and stays put on a blank end.
+const ENTRY_NAME = 'House & Hammer';
+const ENTRY_FORMAT = 'four ends, six stones each, sweeping and take-outs on pebble ice';
+console.log(`${ENTRY_NAME} — ${ENTRY_FORMAT}`);
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
