@@ -12,6 +12,20 @@ A curling duel in the browser: you (red) against The Skip (gold), four ends,
 six stones each per end, played from above on a pebble-ice sheet with the
 house, guards, take-outs, freezes, sweeping and the hammer.
 
+## Features
+
+- **Full club rules** — hog line, back line, guards, draws, take-outs,
+  freezes, peels, blank ends and the hammer passing between ends.
+- **A thinking opponent** — The Skip simulates every shot type with the
+  game's own physics, values the resulting house, and throws with a
+  human touch of error that shrinks as the end goes on.
+- **Real sweeping** — brush ahead of your travelling stone to make it
+  run farther and curl less; the polished trail shows where you worked.
+- **Broadcast presentation** — floodlit pebble ice, glossy house rings,
+  granite stones, players on the sheet (deliverer, sweepers, skip),
+  end-by-end scoreboard and synthesised ice/clack/brush audio.
+- **Zero dependencies** — static files, canvas-drawn, offline.
+
 ## Play
 
 Open `game/index.html` in a desktop browser — static files, no network, no
